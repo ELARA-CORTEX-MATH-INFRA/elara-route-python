@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68.0,<75.0", "wheel>=0.41.0,<1.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elara-route"
+version = "0.1.0"
+description = "Python SDK for the Elara Route API — road, drone, maritime, AV routing + geocoding + fleet tracking"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [
+    {name = ".LEKOLA · CODE ATELIER", email = "hello@elara-cortex.com"}
+]
+keywords = ["routing", "navigation", "geocoding", "fleet", "drone", "africa", "api", "sdk", "elara"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.9,<4.0"
+dependencies = []
+
+[project.urls]
+Homepage = "https://route.elara-cortex.com"
+Documentation = "https://route.elara-cortex.com/developers"
+Repository = "https://github.com/ELARA-CORTEX-MATH-INFRA/elara-route-python"
+Issues = "https://github.com/ELARA-CORTEX-MATH-INFRA/elara-route-python/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0,<9.0.0",
+    "pytest-mock>=3.12.0,<4.0.0",
+    "build>=1.0.0,<2.0.0",
+    "twine>=4.0.0,<6.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["elara_route*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

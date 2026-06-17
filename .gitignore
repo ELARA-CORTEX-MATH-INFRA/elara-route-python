@@ -1,0 +1,30 @@
+# Build / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+key.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
